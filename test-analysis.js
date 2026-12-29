@@ -97,4 +97,31 @@ const over500 = loadFixture("over-500.json");
 assert(over500.els.msg.textContent.includes("Loaded 500 records"));
 assert(over500.els.issues.innerHTML.includes("Only the first 500 of 505 records were processed"));
 
-console.log("All analysis and fixture tests PASSED (" + expectedIssues.length + " sample checks, 9 fixtures).");
+// 3. Company name formats: text, object, missing, and invalid values
+const loadJson = (obj) => {
+  const h = createHarness(sampleRaw);
+  h.els.paste = h.els.paste || { value: "" };
+  h.els.paste.value = JSON.stringify(obj);
+  h.handlers["loadBtn:click"]();
+  return h;
+};
+
+const coText = loadJson({ company: "Kaveri Mills Private Limited", filings: [] });
+assert.strictEqual(coText.els.name.textContent, "Kaveri Mills Private Limited");
+assert.strictEqual(coText.doc.title, "Kaveri Mills Private Limited: company story from filings");
+assert(coText.els.foot.textContent.startsWith("Kaveri Mills Private Limited. "));
+
+const coObj = loadJson({ company: { name: "BluePeak Foods Private Limited" }, filings: [] });
+assert.strictEqual(coObj.els.name.textContent, "BluePeak Foods Private Limited");
+assert.strictEqual(coObj.doc.title, "BluePeak Foods Private Limited: company story from filings");
+assert(coObj.els.foot.textContent.startsWith("BluePeak Foods Private Limited. "));
+
+for (const badCo of [undefined, null, "", "   ", 123, ["Acme"], {}, { name: "  " }]) {
+  const coBad = loadJson({ company: badCo, filings: [] });
+  assert.strictEqual(coBad.els.name.textContent, "Company story");
+  assert.strictEqual(coBad.doc.title, "Company story: company story from filings");
+  assert(!coBad.els.name.textContent.includes("Not stated") && !coBad.els.name.textContent.includes("object Object"));
+  assert(coBad.els.foot.textContent.startsWith("This page summarises"));
+}
+
+console.log("All analysis and fixture tests PASSED (" + expectedIssues.length + " sample checks, 9 fixtures, company-name checks).");

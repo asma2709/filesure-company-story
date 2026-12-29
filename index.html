@@ -751,6 +751,11 @@
             const $ = id => document.getElementById(id);
             const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
             const txt = (v, n = 80) => { if (typeof v !== "string" || !v.trim()) return "Not stated"; v = v.trim(); return v.length > n ? v.slice(0, n) + "…" : v };
+            const readCompany = c => {
+                const raw = typeof c === "string" ? c : c && typeof c === "object" && !Array.isArray(c) && typeof c.name === "string" ? c.name : "";
+                const clean = raw.trim();
+                return clean ? (clean.length > 140 ? clean.slice(0, 140) + "…" : clean) : "";
+            };
             const num = v => { if (typeof v === "string" && v.trim()) v = Number(v.replace(/,/g, "")); return typeof v === "number" && isFinite(v) ? v : null };
             const money = v => v == null ? "Not available" : (v < 0 ? "−" : "") + "₹" + Math.abs(v).toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " lakh";
             const crore = v => v == null ? "Not available" : (v < 0 ? "−" : "") + "₹" + (Math.abs(v) / 100).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " crore";
@@ -937,7 +942,8 @@
             function render(st) {
                 currentState = st;
                 const { data, rawText, broken, recs, inc, use, have, years, sus, gaps, events, partYear } = st;
-                const companyName = data.company ? txt(data.company, 140) : "Company story";
+                const rawCompany = readCompany(data.company);
+                const companyName = rawCompany || "Company story";
                 $("name").textContent = companyName;
                 document.title = companyName + ": company story from filings";
 
@@ -1102,7 +1108,7 @@
 
                 const noteTxt = typeof data.note === "string" ? data.note.trim() : "";
                 const isFictional = /fictional|made up/i.test(noteTxt);
-                const lead = isFictional ? (data.company ? companyName : "This company") + " is fictional and every figure is made up. " : (data.company ? companyName + ". " : "");
+                const lead = isFictional ? (rawCompany ? companyName : "This company") + " is fictional and every figure is made up. " : (rawCompany ? companyName + ". " : "");
                 if ($("foot")) $("foot").textContent = lead + "This page summarises supplied filing data and is not an audit, legal opinion or investment advice.";
 
                 drawCharts();
