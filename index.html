@@ -1,0 +1,1193 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tarangini Packaging Private Limited: company story from filings</title>
+    <style>
+        :root {
+            --navy: #0f2440;
+            --teal: #0b6e69;
+            --bg: #f7f8f6;
+            --card: #fff;
+            --ink: #16233a;
+            --mut: #4d596b;
+            --line: #d5dbdd;
+            --warn: #7d4e00;
+            --warnbg: #fff4da;
+            --bad: #9d2b2b;
+            --accent: #c58a1a;
+            --shadow: 0 8px 24px rgba(15, 36, 64, 0.07)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font: 16.5px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+            overflow-wrap: anywhere
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+            line-height: 1.2;
+            color: var(--navy);
+            margin: 0 0 14px
+        }
+
+        h1 {
+            font-size: clamp(2.4rem, 6vw, 4rem);
+            color: #fff;
+            letter-spacing: -0.015em
+        }
+
+        h2 {
+            font-size: clamp(1.7rem, 3.5vw, 2.1rem)
+        }
+
+        h3 {
+            font-size: 1.2rem
+        }
+
+        p {
+            margin: 0 0 14px
+        }
+
+        a {
+            color: var(--teal);
+            transition: color 180ms ease, background-color 180ms ease
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px
+        }
+
+        .wrap {
+            max-width: 1040px;
+            margin: auto;
+            padding: 0 20px
+        }
+
+        .skip {
+            position: absolute;
+            left: -999px;
+            background: #fff;
+            color: var(--navy);
+            padding: 10px 14px;
+            border-radius: 6px;
+            font-weight: 700;
+            z-index: 30
+        }
+
+        .skip:focus {
+            left: 12px;
+            top: 12px
+        }
+
+        header {
+            background: radial-gradient(circle at 85% 15%, rgba(11, 110, 105, 0.28), transparent 55%), linear-gradient(160deg, #0f2440 0%, #142e52 100%);
+            color: #fff;
+            padding: 56px 0 48px;
+            border-top: 4px solid var(--teal)
+        }
+
+        header p {
+            max-width: 68ch;
+            font-size: 1.125rem;
+            line-height: 1.65;
+            color: #e6edf5;
+            margin: 0
+        }
+
+        .keys {
+            display: grid;
+            gap: 14px;
+            margin: 36px 0 0
+        }
+
+        .keys div {
+            padding: 18px 20px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.05)
+        }
+
+        .keys dd {
+            margin: 6px 0 0;
+            font: clamp(1.85rem, 3vw, 2.35rem)/1.15 Georgia, serif;
+            font-variant-numeric: lining-nums tabular-nums;
+            color: #fff
+        }
+
+        .keys dd small {
+            display: block;
+            margin-top: 6px;
+            color: #cdd9e8;
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-size: .88rem;
+            line-height: 1.4;
+            font-variant-numeric: lining-nums tabular-nums
+        }
+
+        .keys dt {
+            color: #cdd9e8;
+            font-size: .92rem;
+            line-height: 1.45
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.94);
+            border-bottom: 1px solid var(--line)
+        }
+
+        nav .wrap {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            white-space: nowrap;
+            column-gap: 18px;
+            -webkit-overflow-scrolling: touch
+        }
+
+        .banner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 12px 16px;
+            background: #eef7f6;
+            border: 1px solid var(--teal);
+            border-radius: 8px;
+            color: var(--navy);
+            font-weight: 600
+        }
+
+        .banner[hidden] {
+            display: none
+        }
+
+        .banner a {
+            white-space: nowrap
+        }
+
+        nav a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 10px 0;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: .96rem
+        }
+
+        nav a:hover {
+            color: var(--navy);
+            text-decoration: underline;
+            text-underline-offset: 4px
+        }
+
+        section {
+            padding: 52px 0 0;
+            scroll-margin-top: 72px
+        }
+
+        section>p {
+            max-width: 68ch
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 18px;
+            box-shadow: var(--shadow);
+            transition: border-color 180ms ease
+        }
+
+        .sum {
+            margin: 0;
+            padding-left: 20px
+        }
+
+        .sum li {
+            margin-bottom: 14px;
+            max-width: 68ch
+        }
+
+        .sum li:last-child {
+            margin-bottom: 0
+        }
+
+        .tl {
+            list-style: none;
+            margin: 20px 0 0;
+            padding: 0 0 0 26px;
+            position: relative
+        }
+
+        .tl::before {
+            content: "";
+            position: absolute;
+            left: 6px;
+            top: 28px;
+            bottom: 16px;
+            width: 2px;
+            background: linear-gradient(180deg, var(--teal), var(--line))
+        }
+
+        .tl>li {
+            position: relative;
+            border-top: 1px solid var(--line);
+            padding: 20px 0
+        }
+
+        .tl>li:first-child {
+            border-top: 0
+        }
+
+        .tl>li::before {
+            content: "";
+            position: absolute;
+            left: -26px;
+            top: 26px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--teal);
+            border: 3px solid var(--bg);
+            box-shadow: 0 0 0 1px var(--teal)
+        }
+
+        .tl h3 {
+            display: inline-block;
+            align-self: start;
+            justify-self: start;
+            background: var(--navy);
+            color: #fff;
+            font-family: inherit;
+            font-size: .88rem;
+            font-weight: 700;
+            letter-spacing: .02em;
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin: 0 0 12px
+        }
+
+        .ev {
+            border-left: 3px solid var(--teal);
+            padding: 4px 0 4px 16px;
+            margin: 0 0 16px;
+            max-width: 68ch
+        }
+
+        .ev:last-child {
+            margin-bottom: 0
+        }
+
+        .ev p {
+            margin: 0 0 4px
+        }
+
+        .ev small,
+        .mut {
+            color: var(--mut)
+        }
+
+        .ev.f {
+            border-left: 4px solid var(--accent);
+            background: var(--warnbg);
+            padding: 10px 16px;
+            border-radius: 0 8px 8px 0
+        }
+
+        .charts {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 20px;
+            margin-top: 16px
+        }
+
+        .charts .card,
+        .grid .card {
+            min-width: 0
+        }
+
+        .scroll {
+            overflow-x: auto;
+            max-width: 100%
+        }
+
+        svg {
+            display: block;
+            font-size: 10.5px;
+            fill: var(--ink)
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--card);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow)
+        }
+
+        th,
+        td {
+            padding: 14px;
+            text-align: left;
+            vertical-align: top;
+            border-bottom: 1px solid var(--line);
+            overflow-wrap: anywhere;
+            font-variant-numeric: lining-nums tabular-nums
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f2f5f4
+        }
+
+        tbody tr:last-child th,
+        tbody tr:last-child td {
+            border-bottom: 0
+        }
+
+        thead th {
+            background: var(--navy);
+            color: #fff;
+            font-weight: 700;
+            letter-spacing: .01em
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: .88rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border: 1px solid;
+            border-radius: 4px;
+            margin-bottom: 10px
+        }
+
+        .Fixed {
+            color: var(--teal);
+            background: #eef7f6
+        }
+
+        .Flagged {
+            color: var(--warn);
+            background: var(--warnbg);
+            border-color: var(--accent)
+        }
+
+        .Missing {
+            color: var(--bad);
+            background: #fdf2f2
+        }
+
+        .grid {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: 1fr;
+            margin-top: 18px
+        }
+
+        .card:has(> .Fixed) {
+            border-left: 4px solid var(--teal)
+        }
+
+        .card:has(> .Flagged) {
+            border-left: 4px solid var(--accent)
+        }
+
+        .card:has(> .Missing) {
+            border-left: 4px solid var(--bad)
+        }
+
+        .grid .card p:first-of-type {
+            font-size: 1.06rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 2px 0 8px
+        }
+
+        .grid p {
+            margin: 8px 0 0;
+            max-width: 68ch
+        }
+
+        details {
+            margin-top: 24px
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+            padding: 12px 0;
+            color: var(--navy);
+            transition: color 180ms ease
+        }
+
+        pre {
+            white-space: pre-wrap;
+            font-size: .85rem;
+            max-height: 360px;
+            overflow: auto;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 16px
+        }
+
+        .try label {
+            display: block;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 14px 0 6px
+        }
+
+        .try input[type="file"],
+        .try textarea {
+            width: 100%;
+            font: inherit;
+            padding: 10px 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--bg);
+            color: var(--ink)
+        }
+
+        .try .btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px
+        }
+
+        .try button {
+            font: inherit;
+            font-weight: 700;
+            padding: 10px 18px;
+            min-height: 44px;
+            border-radius: 8px;
+            border: 1px solid var(--navy);
+            background: var(--navy);
+            color: #fff;
+            cursor: pointer;
+            transition: background-color 180ms ease
+        }
+
+        .try button.sec {
+            background: var(--card);
+            color: var(--navy)
+        }
+
+        .try .msg {
+            margin: 12px 0 0;
+            font-weight: 600;
+            color: var(--teal)
+        }
+
+        .try .msg.err {
+            color: var(--bad)
+        }
+
+        footer {
+            margin-top: 64px;
+            padding: 28px 0;
+            background: var(--navy);
+            color: #e6edf5
+        }
+
+        @media(min-width:700px) {
+            body {
+                font-size: 17px
+            }
+
+            header {
+                padding: 72px 0 56px
+            }
+
+            .card {
+                padding: 24px
+            }
+
+            .keys {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 16px
+            }
+
+            .charts {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px
+            }
+
+            .grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .tl>li {
+                display: grid;
+                grid-template-columns: 140px 1fr;
+                gap: 24px
+            }
+
+            .tl h3 {
+                margin: 0
+            }
+        }
+
+        @media(max-width:639px) {
+            thead {
+                position: absolute;
+                left: -999px
+            }
+
+            table {
+                background: transparent;
+                box-shadow: none;
+                border-radius: 0
+            }
+
+            table,
+            tbody,
+            tr,
+            td,
+            tbody th {
+                display: block
+            }
+
+            tr {
+                background: var(--card);
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                box-shadow: var(--shadow);
+                margin-bottom: 14px;
+                overflow: hidden
+            }
+
+            tbody tr:nth-child(even) {
+                background: var(--card)
+            }
+
+            tbody th {
+                background: var(--navy);
+                color: #fff;
+                font-weight: 700
+            }
+
+            td {
+                padding: 10px 14px
+            }
+
+            td::before {
+                content: attr(data-l) ": ";
+                font-weight: 700;
+                color: var(--navy)
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            html {
+                scroll-behavior: auto
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important
+            }
+        }
+
+        @media print {
+
+            nav,
+            .skip {
+                display: none
+            }
+
+            .card,
+            table,
+            tr {
+                box-shadow: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="wrap">
+            <h1 id="name">Company story</h1>
+            <p id="line">This page needs JavaScript to read the filings.</p>
+            <dl class="keys" id="keys"></dl>
+        </div>
+    </header>
+    <nav aria-label="Page sections">
+        <div class="wrap"><a href="#summary">Summary</a><a href="#timeline">Timeline</a><a href="#trend">Chart</a><a
+                href="#table">Financials</a><a href="#quality">Data quality</a><a href="#try">Try your file</a></div>
+    </nav>
+    <main id="main" class="wrap">
+        <div id="topBanner" class="banner" role="status" aria-live="polite" hidden><span id="topMsg"></span><a href="#try">Back to loader</a></div>
+        <section id="summary">
+            <h2>The story in one minute</h2>
+            <div class="card">
+                <ul class="sum" id="sum"></ul>
+            </div>
+        </section>
+        <section id="timeline">
+            <h2>Year-by-year timeline</h2>
+            <p class="mut">Indian financial years run from April to March. Accounts appear under the year they report
+                on; loans, director changes and share allotments are arranged by their filing date.</p>
+            <ol class="tl" id="tl"></ol>
+        </section>
+        <section id="trend">
+            <h2>Revenue and profit</h2>
+            <p class="mut">All amounts in ₹ lakh. Each chart has its own scale. An amber “!” marks a doubtful figure,
+                shown as filed.</p>
+            <div class="charts">
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <div class="scroll" id="c1"></div>
+                </div>
+                <div class="card">
+                    <h3>Profit or loss</h3>
+                    <div class="scroll" id="c2"></div>
+                </div>
+            </div>
+        </section>
+        <section id="table">
+            <h2>Financial table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Year</th>
+                        <th scope="col">Revenue</th>
+                        <th scope="col">Profit or loss</th>
+                        <th scope="col">What changed</th>
+                    </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+            </table>
+        </section>
+        <section id="quality">
+            <h2>Data quality</h2>
+            <p><span class="tag Fixed">Fixed</span> The filings themselves settle the problem, so we applied a stated
+                rule and kept the original visible.</p>
+            <p><span class="tag Flagged">Flagged</span> Something looks wrong or unusual, but the filings cannot settle
+                it. Figures are shown as filed.</p>
+            <p><span class="tag Missing">Missing</span> The supplied data has no record. We have not estimated it. This
+                does not prove that nothing was filed.</p>
+            <div class="grid" id="issues"></div>
+            <details>
+                <summary>See every record exactly as supplied</summary>
+                <pre id="raw" tabindex="0"></pre>
+            </details>
+        </section>
+        <section id="try" class="try">
+            <h2>Try another filings file</h2>
+            <div class="card">
+                <p class="mut">Load any company filings JSON (up to 1 MB) to inspect it with the same checks. Everything runs locally in your browser.</p>
+                <label for="file">Choose a JSON file</label>
+                <input type="file" id="file" accept=".json,application/json">
+                <label for="paste">Or paste filings JSON</label>
+                <textarea id="paste" rows="5" placeholder='{"company":"Example Pvt Ltd","filings":[...]}'></textarea>
+                <div class="btns">
+                    <button type="button" id="loadBtn">Load JSON</button>
+                    <button type="button" id="resetBtn" class="sec">Reset to sample</button>
+                </div>
+                <p id="msg" class="msg" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap" id="foot">Tarangini Packaging Private Limited is fictional and every figure is made up. This page
+            summarises supplied filing data and is not an audit, legal opinion or investment advice.</div>
+    </footer>
+
+    <script type="application/json" id="data">
+{"note":"This company and every figure are made up.","company":"Tarangini Packaging Private Limited","filings":[
+{"id":"S1001","form":"Incorporation","filed":"2016-07-11","financial_year":null,"directors":["Meera Joshi","Arvind Rao"],"capital_inr":100000},
+{"id":"S1014","form":"Accounts","filed":"2017-10-28","financial_year":"2016-17","unit":"rupees","revenue":1840000,"profit":-310000},
+{"id":"S1015","form":"Annual return","filed":"2017-11-26","financial_year":"2016-17","shareholders":2},
+{"id":"S1042","form":"Accounts","filed":"2018-10-30","financial_year":"2017-18","unit":"lakhs","revenue":96.4,"profit":4.1},
+{"id":"S1043","form":"Annual return","filed":"2018-11-29","financial_year":"2017-18","shareholders":2},
+{"id":"S1077","form":"Share allotment","filed":"2019-02-15","financial_year":null,"shares":15000,"raised_inr":4500000},
+{"id":"S1081","form":"Accounts","filed":"29/10/2019","financial_year":"2018-19","unit":"lakhs","revenue":214.7,"profit":18.2},
+{"id":"S1081","form":"Accounts","filed":"2019-10-29","financial_year":"2018-19","unit":"lakhs","revenue":214.7,"profit":18.2},
+{"id":"S1102","form":"Loan registered","filed":"2020-01-20","financial_year":null,"lender":"Sample Bank","amount_inr":12000000},
+{"id":"S1129","form":"Accounts","filed":"2021-01-12","financial_year":"2019-20","unit":"lakhs","revenue":198.3,"profit":-22.6},
+{"id":"S1130","form":"Director left","filed":"2020-12-02","financial_year":null,"name":"Arvind Rao"},
+{"id":"S1131","form":"Director joined","filed":"2020-12-02","financial_year":null,"name":"Farah Khan"},
+{"id":"S1166","form":"Accounts","filed":"2022-10-27","financial_year":"2021-22","unit":"lakhs","revenue":402.9,"profit":31.5},
+{"id":"S1171","form":"Accounts","filed":"2022-12-15","financial_year":"2021-22","unit":"lakhs","revenue":412.9,"profit":29.8,"note":"Revised"},
+{"id":"S1190","form":"Loan repaid","filed":"2019-06-30","financial_year":null,"lender":"Sample Bank","amount_inr":12000000},
+{"id":"S1204","form":"Accounts","filed":"2023-10-29","financial_year":"2022-23","unit":"crores","revenue":6.38,"profit":0.54},
+{"id":"S1205","form":"Annual return","filed":"2023-11-28","financial_year":"2022-23","shareholders":5},
+{"id":"S1239","form":"Accounts","filed":"2024-10-30","financial_year":"2023-24","unit":"lakhs","revenue":8.91,"profit":0.77},
+{"id":"S1266","form":"Accounts","filed":"2025-10-30","financial_year":"2024-25","unit":"lakhs","revenue":1124.6,"profit":102.3}
+]}
+</script>
+    <script>
+        (function () {
+            "use strict";
+            const $ = id => document.getElementById(id);
+            const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+            const txt = (v, n = 80) => { if (typeof v !== "string" || !v.trim()) return "Not stated"; v = v.trim(); return v.length > n ? v.slice(0, n) + "…" : v };
+            const num = v => { if (typeof v === "string" && v.trim()) v = Number(v.replace(/,/g, "")); return typeof v === "number" && isFinite(v) ? v : null };
+            const money = v => v == null ? "Not available" : (v < 0 ? "−" : "") + "₹" + Math.abs(v).toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " lakh";
+            const crore = v => v == null ? "Not available" : (v < 0 ? "−" : "") + "₹" + (Math.abs(v) / 100).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " crore";
+            const inr = v => num(v) === null ? null : num(v) / 1e5;
+            const FY = y => y + "-" + String((y + 1) % 100).padStart(2, "0");
+            const fyParse = s => { const m = /^((?:19|20)\d\d)-(\d\d)$/.exec(s); return m && (+m[1] + 1) % 100 === +m[2] ? +m[1] : null };
+            const joinAnd = a => a.length <= 1 ? (a[0] || "") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+            const fmtUnitAmt = (u, v) => {
+                const n = num(v);
+                if (u === "rupees" && n !== null) return (n < 0 ? "−" : "") + "₹" + Math.abs(n).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+                return v;
+            };
+            function date(s) {
+                let m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s), y, mo, d;
+                if (m) [, y, mo, d] = m; else if (m = /^(\d\d)\/(\d\d)\/(\d{4})$/.exec(s)) [, d, mo, y] = m; else return null;
+                const x = new Date(Date.UTC(+y, mo - 1, +d));
+                return x.getUTCMonth() === mo - 1 && x.getUTCDate() === +d ? x : null;
+            }
+            const show = d => d ? d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "date not readable";
+
+            function parseInput(rawText) {
+                if (typeof rawText !== "string" || !rawText.trim()) return { ok: false, error: "Input is blank. Choose a .json file or paste JSON into the box, then click Load JSON." };
+                let parsed;
+                try { parsed = JSON.parse(rawText); } catch (e) {
+                    const detail = e && e.message ? " (" + e.message + ")" : "";
+                    return { ok: false, error: "Invalid JSON" + detail + ". Fix the syntax error (check quotes, commas, and brackets) and try again. Keeping the current page." };
+                }
+                if (!parsed || typeof parsed !== "object" || Array.isArray(parsed) || !Array.isArray(parsed.filings)) {
+                    return { ok: false, error: "The JSON is missing a \"filings\" array. Wrap your records in {\"company\": \"...\", \"filings\": [...]} and try again. Keeping the current page." };
+                }
+                return { ok: true, data: parsed, rawText };
+            }
+
+            function analyze(data, rawText, broken) {
+                const issues = [];
+                const issue = (type, title, body, rank = 9) => issues.push({ type, title, body, rank });
+                if (broken) issue("Flagged", "The data could not be read", "The filing data is not valid JSON, so no figures are shown. Correct the file and reload.", 1);
+
+                let list = Array.isArray(data.filings) ? data.filings : [];
+                const good = list.filter(r => r && typeof r === "object" && !Array.isArray(r));
+                if (good.length < list.length) issue("Flagged", "Unreadable entries", (list.length - good.length) + " entries were not records and were left out.", 9);
+                if (good.length > 500) issue("Flagged", "Very long input", "Only the first 500 of " + good.length + " records were processed.", 9);
+                list = good.slice(0, 500);
+
+                const seen = new Map(), ids = new Map(), recs = [];
+                let dupCount = 0;
+                for (const r of list) {
+                    const d = date(r.filed), id = txt(r.id, 20), form = txt(r.form, 60);
+                    const key = JSON.stringify(Object.keys(r).sort().map(k => [k, k === "filed" && d ? +d : r[k]]));
+                    if (seen.has(key)) {
+                        dupCount++;
+                        const prevRec = seen.get(key);
+                        issue("Fixed", "Duplicate filing " + esc(id), "The same record appears twice with identical contents. One date is written as " + esc(txt(prevRec.filed, 20)) + " and the other as " + esc(txt(r.filed, 20)) + ". Both mean " + show(d) + ". It is counted once.", 5);
+                        continue;
+                    }
+                    seen.set(key, r);
+                    if (ids.has(id)) issue("Flagged", "Filing ID " + esc(id) + " reused", "Records with this ID have different contents. Both were kept, and the latest usable accounts are used.", 5);
+                    ids.set(id, (ids.get(id) || 0) + 1);
+                    if (!d) issue("Flagged", "Unreadable date in " + esc(id), "The date is missing or impossible. The record is kept but not placed by date.", 8);
+                    else if (d > new Date()) issue("Flagged", "Future date in " + esc(id), "The filing date is " + show(d) + ", which is in the future.", 8);
+                    const idNum = /(\d+)$/.exec(id);
+                    recs.push({ r, d, id, idNum: idNum ? +idNum[1] : null, form, fy: fyParse(r.financial_year) });
+                }
+
+                // Check for IDs far out of date order (prefer matching lender loan registration when applicable)
+                for (const x of recs) {
+                    if (!x.d || x.idNum === null) continue;
+                    const laterById = recs.filter(o => o.d && o.idNum !== null && o.idNum < x.idNum && (o.d - x.d) > 180 * 864e5);
+                    if (laterById.length) {
+                        const matchLoan = x.form === "Loan repaid" && laterById.find(o => o.form === "Loan registered" && o.r.lender === x.r.lender);
+                        const ref = matchLoan || laterById[laterById.length - 1];
+                        issue("Flagged", "Filing ID and date sequence inconsistency", esc(x.id + " is filed on " + show(x.d) + ", far earlier than lower-numbered ID " + ref.id + " (filed on " + show(ref.d) + "). IDs alone cannot show that a date is wrong."), 2);
+                    }
+                }
+
+                const byDate = (a, b) => (a.d || 0) - (b.d || 0);
+                recs.sort(byDate);
+                const inc = recs.find(x => x.form === "Incorporation");
+                if (inc && inc.d) recs.forEach(x => { if (x.d && x.d < inc.d) issue("Flagged", "Date before incorporation: " + esc(x.id), "This filing is dated before the company was incorporated.", 2) });
+
+                const factor = { rupees: 1e-5, lakhs: 1, crores: 100 }, acc = new Map(), units = [];
+                for (const x of recs.filter(x => x.form === "Accounts")) {
+                    if (x.fy === null) { issue("Flagged", "Accounts without a valid year: " + esc(x.id), "These accounts have no readable financial year and are not charted.", 8); continue }
+                    const f = factor[x.r.unit], conv = v => f && num(v) !== null ? Math.round(num(v) * f * 1e4) / 1e4 : null;
+                    x.rev = conv(x.r.revenue); x.pro = conv(x.r.profit);
+                    if (x.rev === null || x.pro === null) issue("Missing", "Incomplete figures in " + esc(x.id), "Revenue, profit or a recognised unit is missing. Unavailable values are not estimated.", 3);
+                    else if (x.r.unit !== "lakhs") units.push("FY " + FY(x.fy) + " (" + x.id + ") was filed in " + x.r.unit + ": revenue " + fmtUnitAmt(x.r.unit, x.r.revenue) + ", profit " + fmtUnitAmt(x.r.unit, x.r.profit) + ".");
+                    if (!acc.has(x.fy)) acc.set(x.fy, []);
+                    acc.get(x.fy).push(x);
+                }
+                if (units.length) issue("Fixed", "Mixed money units", esc(units.join(" ")) + " All amounts were converted to ₹ lakh (1 crore = 100 lakh; 1 lakh = ₹1,00,000).", 6);
+
+                const use = new Map();
+                for (const [y, a] of acc.entries()) {
+                    const score = x => (x.rev !== null) + (x.pro !== null);
+                    const best = a.slice().sort((p, q) => score(p) - score(q) || byDate(p, q)).pop();
+                    use.set(y, best);
+                    a.filter(x => x !== best).forEach(o => {
+                        if (o.rev !== null && o.pro !== null && o.rev === best.rev && o.pro === best.pro && o.id !== best.id) {
+                            o.dup = true;
+                            issue("Fixed", "Duplicate accounts for FY " + FY(y), esc(o.id + " and " + best.id + " report identical figures for FY " + FY(y) + " (revenue " + money(best.rev) + ", profit " + money(best.pro) + "). Counted once using " + best.id + "."), 5);
+                        } else if (score(o) < score(best) && byDate(o, best) > 0) {
+                            o.old = true;
+                            issue("Flagged", "Later unusable accounts for FY " + FY(y), esc(o.id + " (" + show(o.d) + ") is dated after " + best.id + " (" + show(best.d) + ") but lacks complete usable figures, so " + best.id + " is used instead."), 4);
+                        } else {
+                            o.old = true;
+                            best.revised = true;
+                            issue("Fixed", "Revised accounts for FY " + FY(y), esc(o.id + " (" + show(o.d) + ") showed revenue " + money(o.rev) + " and profit " + money(o.pro) + ". " + best.id + " (" + show(best.d) + ") shows revenue " + money(best.rev) + " and profit " + money(best.pro) + ". The later usable filing is used. The earlier one is kept here and in the timeline."), 4);
+                        }
+                    });
+                }
+
+                const have = [...use.keys()].sort((a, b) => a - b);
+                const start = Math.min(...have, ...(inc && inc.d ? [inc.d.getUTCFullYear() - (inc.d.getUTCMonth() < 3)] : []));
+                const years = [];
+                if (have.length) for (let y = start; y <= have[have.length - 1]; y++) years.push(y);
+
+                const sus = new Map();
+                const far = (a, b) => a > 0 && b > 0 && (a / b > 10 || b / a > 10);
+                const pts = have.filter(y => use.get(y).rev > 0);
+                for (let i = 1; i < pts.length - 1; i++) { const v = use.get(pts[i]).rev; if (far(v, use.get(pts[i - 1]).rev) && far(v, use.get(pts[i + 1]).rev)) sus.set(pts[i], 1); }
+                if (pts.length > 2) [[pts[0], pts.slice(1)], [pts[pts.length - 1], pts.slice(0, -1).reverse()]].forEach(([y, o]) => { const n = o.find(k => !sus.has(k)); if (n !== undefined && far(use.get(y).rev, use.get(n).rev)) sus.set(y, 1); });
+
+                have.forEach(y => {
+                    const a = use.get(y);
+                    if (sus.has(y)) {
+                        let msg = a.id + " reports revenue of " + money(a.rev) + " and profit of " + money(a.pro) + ", more than ten times away from nearby years. A wrong unit label (for example, crores entered as lakhs) is one possible cause, but the filings do not confirm it. Shown as filed. No growth rate is calculated to or from this year.";
+                        if (a.rev > 0 && a.pro !== null) {
+                            const m = a.pro / a.rev;
+                            const near = have.filter(k => k !== y && !sus.has(k) && use.get(k).rev > 0 && use.get(k).pro !== null).map(k => use.get(k).pro / use.get(k).rev);
+                            if (near.some(nm => Math.abs(m - nm) <= 0.03)) {
+                                msg += " Its profit margin (" + (m * 100).toFixed(1) + "%) is close to nearby years.";
+                            }
+                        }
+                        issue("Flagged", "Implausible figures for FY " + FY(y), esc(msg), 1);
+                    }
+                    if (a.pro !== null && a.rev !== null && a.pro > a.rev) { sus.set(y, 1); issue("Flagged", "Profit exceeds revenue in FY " + FY(y), "This is unusual. Shown as filed.", 1); }
+                    const late = a.d ? Math.round((a.d - Date.UTC(y + 1, 2, 31)) / 864e5) : 0;
+                    if (late > 270 && !a.revised) issue("Flagged", "Later filing for FY " + FY(y), esc(a.id + " is dated " + show(a.d) + ", " + late + " days after the year ended. The data does not say why, or whether any deadline applied."), 8);
+                });
+
+                const gaps = years.filter(y => !use.has(y));
+                if (gaps.length) issue("Missing", "No accounts for FY " + gaps.map(FY).join(", "), "There is no revenue or profit figure for this period. The chart leaves a gap and nothing is estimated.", 3);
+                const noRet = years.filter(y => !recs.some(x => x.form === "Annual return" && x.fy === y));
+                if (noRet.length) issue("Missing", "Annual returns not in the data", "None supplied for FY " + noRet.map(FY).join(", ") + ". Shareholder numbers for these years are unknown.", 7);
+
+                const first = have.find(y => use.get(y).rev !== null);
+                const partYear = !!(inc && inc.d && first !== undefined && (inc.d.getUTCFullYear() - (inc.d.getUTCMonth() < 3)) === first && (inc.d.getUTCMonth() !== 3 || inc.d.getUTCDate() !== 1));
+                if (partYear) {
+                    issue("Flagged", "First year is a part year", esc("The company was incorporated on " + show(inc.d) + " during FY " + FY(first) + ", so the next year's growth is not a full-year comparison."), 9);
+                }
+
+                const loans = [], board = new Set(inc && Array.isArray(inc.r.directors) ? inc.r.directors.map(n => txt(n)) : []);
+                const events = [];
+                for (const x of recs) {
+                    const r = x.r, fy = x.fy !== null ? x.fy : x.d ? x.d.getUTCFullYear() - (x.d.getUTCMonth() < 3) : null;
+                    let title = x.form, body = "", flag = false;
+                    if (x.form === "Incorporation") body = "Directors: " + (Array.isArray(r.directors) ? r.directors.slice(0, 20).map(n => txt(n)).join(", ") : "not stated") + ". Capital: " + money(inr(r.capital_inr)) + ".";
+                    else if (x.form === "Accounts") {
+                        title = x.dup ? "Duplicate accounts" : x.old ? "Original accounts, later revised" : (x.revised ? "Revised accounts: " : "Accounts: ") + (x.pro == null ? "profit not available" : x.pro < 0 ? "loss" : "profit");
+                        body = "Revenue " + money(x.rev ?? null) + ". Profit or loss " + money(x.pro ?? null) + "."; flag = !x.old && !x.dup && sus.has(x.fy);
+                    } else if (x.form === "Annual return") body = "Shareholders: " + (num(r.shareholders) ?? "not stated") + ".";
+                    else if (x.form === "Share allotment") body = (num(r.shares) === null ? "Number of" : num(r.shares).toLocaleString("en-IN")) + " shares allotted, raising " + money(inr(r.raised_inr)) + ", filed on " + show(x.d) + ".";
+                    else if (x.form === "Loan registered") { loans.push(x); body = money(inr(r.amount_inr)) + " from " + txt(r.lender) + ", filed on " + show(x.d) + "."; }
+                    else if (x.form === "Loan repaid") {
+                        body = money(inr(r.amount_inr)) + " to " + txt(r.lender) + ", filed on " + show(x.d) + ".";
+                        if (!loans.some(l => l.r.lender === r.lender)) {
+                            flag = true; const later = recs.find(l => l.form === "Loan registered" && l.r.lender === r.lender);
+                            body += " Repayment filing is dated before the matching registration filing.";
+                            issue("Flagged", "Loan repayment date does not fit", esc(x.id + " is a loan repayment filing dated " + show(x.d) + ". " + (later ? "The only matching loan registration filing (" + later.id + ") is dated later, on " + show(later.d) + "." : "No matching loan registration filing is in the data.") + " A filing date may be wrong, or an earlier loan may be absent. The filings cannot tell us which, so whether the registered loan was repaid is unconfirmed."), 2);
+                        }
+                    } else if (x.form === "Director joined") { board.add(txt(r.name)); body = txt(r.name) + " joined the board, filed on " + show(x.d) + "."; }
+                    else if (x.form === "Director left") { const n = txt(r.name); if (!board.delete(n)) { flag = true; issue("Flagged", "Unmatched director exit", esc(n + " was not listed as a director before this filing."), 9); } body = n + " left the board, filed on " + show(x.d) + "."; }
+                    else { body = "A filing of a type this page does not interpret."; flag = true; }
+                    events.push({ fy, d: x.d, id: x.id, title, body, flag });
+                }
+
+                const sortedIssues = issues.slice().sort((a, b) => a.rank - b.rank).map((it, idx) => ({ ...it, domId: "dq-" + idx }));
+                return { data, rawText, broken, recs, inc, use, have, years, sus, gaps, events, issues: sortedIssues, partYear, first, board: [...board], readCount: list.length, dupCount };
+            }
+
+            let currentState = null;
+
+            function render(st) {
+                currentState = st;
+                const { data, rawText, broken, recs, inc, use, have, years, sus, gaps, events, partYear } = st;
+                const companyName = data.company ? txt(data.company, 140) : "Company story";
+                $("name").textContent = companyName;
+                document.title = companyName + ": company story from filings";
+
+                const first = have.find(y => use.get(y).rev !== null);
+                const last = [...have].reverse().find(y => use.get(y).rev !== null);
+                const losses = have.filter(y => use.get(y).pro !== null && use.get(y).pro < 0);
+                const gains = have.filter(y => use.get(y).pro !== null && use.get(y).pro > 0);
+                const known = have.filter(y => use.get(y).pro !== null);
+                const dub = sus.size;
+
+                const revStart = first === undefined ? "" : (Math.abs(use.get(first).rev) >= 100 ? crore(use.get(first).rev) : money(use.get(first).rev));
+                const revEnd = last === undefined ? "" : (Math.abs(use.get(last).rev) >= 100 ? crore(use.get(last).rev) : money(use.get(last).rev));
+                const fyCount = years.length + " financial year" + (years.length === 1 ? "" : "s") + ": " + losses.length + " with losses, " + gaps.length + " missing, " + dub + " doubtful.";
+
+                if (!recs.length && !broken) {
+                    $("line").textContent = "No filings are included in this file.";
+                } else if (first === undefined) {
+                    $("line").textContent = "No usable financial figures are available in the supplied filings.";
+                } else if (first === last) {
+                    $("line").textContent = "Filed revenue in FY " + FY(first) + " was " + revEnd + ". " + fyCount;
+                } else {
+                    const verb = use.get(last).rev > use.get(first).rev ? "grew" : use.get(last).rev < use.get(first).rev ? "fell" : "stayed flat at";
+                    $("line").textContent = verb === "stayed flat at"
+                        ? "Revenue stayed flat at " + revEnd + " from FY " + FY(first) + " to FY " + FY(last) + ". " + fyCount
+                        : "Revenue " + verb + " from " + revStart + " in FY " + FY(first) + " to " + revEnd + " in FY " + FY(last) + ". " + fyCount;
+                }
+
+                const L = last === undefined ? null : use.get(last);
+                const heroAmt = v => v == null ? ["Not available", ""] : Math.abs(v) >= 100 ? [crore(v), money(v)] : [money(v), ""];
+                const [revMain, revSub] = L ? heroAmt(L.rev) : ["Not available", ""];
+                const [proMain, proSub] = L ? heroAmt(L.pro !== null && L.pro < 0 ? Math.abs(L.pro) : L.pro) : ["Not available", ""];
+                const profSub = dub ? (dub === 1 ? "One year is doubtful." : dub + " years are doubtful.") : "";
+                $("keys").innerHTML = [
+                    [revMain, L ? "Revenue, FY " + FY(last) + (sus.has(last) ? " (doubtful)" : "") : "Latest revenue", revSub],
+                    [proMain, L ? (L.pro !== null && L.pro < 0 ? "Loss" : "Profit") + ", FY " + FY(last) : "Latest profit", proSub],
+                    [known.length ? gains.length + " of " + known.length : "Not available", "Profitable years", profSub]
+                ].map(([v, l, sub]) => "<div><dt>" + l + "</dt><dd>" + v + (sub ? "<small>" + sub + "</small>" : "") + "</dd></div>").join("");
+
+                const s = [];
+                if (inc || first !== undefined) {
+                    const incPart = inc ? "Incorporated on " + show(inc.d) + " with " + money(inr(inc.r.capital_inr)) + " capital" : "";
+                    let revPart = "";
+                    if (first !== undefined && first !== last) {
+                        const verb = use.get(last).rev > use.get(first).rev ? "grew" : use.get(last).rev < use.get(first).rev ? "fell" : "stayed flat";
+                        revPart = verb === "stayed flat"
+                            ? "revenue stayed flat at " + revEnd + " from FY " + FY(first) + " to FY " + FY(last)
+                            : "revenue " + verb + " from " + revStart + " in FY " + FY(first) + " to " + revEnd + " in FY " + FY(last);
+                    } else if (first !== undefined) {
+                        revPart = "filed revenue for FY " + FY(first) + " was " + revEnd;
+                    }
+                    const line1 = [incPart, revPart].filter(Boolean).join("; ");
+                    s.push(esc(line1.charAt(0).toUpperCase() + line1.slice(1) + "."));
+                }
+                if (losses.length || gains.length) {
+                    const lossFys = losses.map(y => "FY " + FY(y));
+                    const gainFys = gains.map(y => "FY " + FY(y));
+                    const dubGains = gains.filter(y => sus.has(y));
+                    const dubNote = dubGains.length ? " (though " + joinAnd(dubGains.map(y => "FY " + FY(y))) + (dubGains.length === 1 ? " is" : " are") + " doubtful)" : "";
+                    const gainCnt = gains.length + " profit year" + (gains.length === 1 ? "" : "s");
+                    if (losses.length && gains.length) {
+                        s.push(esc("The company made a loss in " + joinAnd(lossFys) + " and filed " + gainCnt + dubNote + "."));
+                    } else if (losses.length) {
+                        s.push(esc("The company made a loss in " + joinAnd(lossFys) + "."));
+                    } else {
+                        s.push(esc("The company filed " + gainCnt + dubNote + "."));
+                    }
+                }
+                const shares = recs.filter(x => x.form === "Annual return" && x.fy !== null && num(x.r.shareholders) !== null);
+                const allot = recs.filter(x => x.form === "Share allotment");
+                const loanReg = recs.filter(x => x.form === "Loan registered");
+                const loanRepay = recs.filter(x => x.form === "Loan repaid");
+                const moneyParts = [];
+                if (allot.length) moneyParts.push("allotted " + allot.map(a => (num(a.r.shares) ? num(a.r.shares).toLocaleString("en-IN") + " shares (" + money(inr(a.r.raised_inr)) + ", filed on " + show(a.d) + ")" : "shares (filed on " + show(a.d) + ")")).join(", "));
+                if (shares.length > 1 && num(shares[0].r.shareholders) !== num(shares[shares.length - 1].r.shareholders)) {
+                    moneyParts.push("shareholders rose from " + num(shares[0].r.shareholders) + " to " + num(shares[shares.length - 1].r.shareholders) + " by FY " + FY(shares[shares.length - 1].fy));
+                }
+                if (loanReg.length) {
+                    let loanTxt = "registered a " + money(inr(loanReg[0].r.amount_inr)) + " loan from " + txt(loanReg[0].r.lender) + " (filed on " + show(loanReg[0].d) + ")";
+                    if (events.some(e => e.flag && e.title === "Loan repaid")) {
+                        loanTxt += "; a repayment filing also exists but is dated before the registration, so whether the loan is repaid is unconfirmed";
+                    } else if (loanRepay.length) {
+                        loanTxt += "; a repayment filing was filed on " + show(loanRepay[0].d);
+                    }
+                    moneyParts.push(loanTxt);
+                }
+                if (moneyParts.length) s.push(esc("Money raised and borrowed: " + moneyParts.join("; ") + "."));
+
+                const dirChg = recs.filter(x => x.form === "Director joined" || x.form === "Director left");
+                const boardList = st.board || [];
+                if (dirChg.length) {
+                    const byDateMap = new Map();
+                    for (const d of dirChg) {
+                        const dt = show(d.d);
+                        if (!byDateMap.has(dt)) byDateMap.set(dt, []);
+                        byDateMap.get(dt).push(txt(d.r.name) + (d.form === "Director joined" ? " joined" : " left"));
+                    }
+                    const chgTxt = [...byDateMap.entries()].map(([dt, acts]) => joinAnd(acts) + " (filed on " + dt + ")").join("; ");
+                    s.push(esc("Board changes: " + chgTxt + (boardList.length ? ", leaving " + joinAnd(boardList) + " on the board." : ".")));
+                } else if (boardList.length) {
+                    s.push(esc("Directors on record: " + joinAnd(boardList) + "."));
+                }
+
+                const issues = st.issues || [];
+                const warnLines = [];
+                let loanComboDone = false;
+                const loanIss = issues.find(i => i.title === "Loan repayment date does not fit");
+                const seqIss = issues.find(i => i.title === "Filing ID and date sequence inconsistency");
+                for (const i of issues) {
+                    if (i.type !== "Flagged" && i.type !== "Missing") continue;
+                    if (i === loanIss || i === seqIss) {
+                        if (!loanComboDone) {
+                            loanComboDone = true;
+                            if (loanIss && seqIss) {
+                                warnLines.push('<a href="#' + loanIss.domId + '">The loan repayment filing is dated before registration</a> and <a href="#' + seqIss.domId + '">its reference number does not match the date order</a>');
+                            } else {
+                                const one = loanIss || seqIss;
+                                warnLines.push('<a href="#' + one.domId + '">' + one.title + "</a>");
+                            }
+                        }
+                        continue;
+                    }
+                    let label = i.title;
+                    const fyM = /FY (\d{4}-\d\d)/.exec(i.title);
+                    const daysM = /(\d+) days after the year ended/.exec(i.body);
+                    if (/^Implausible figures/.test(i.title) && fyM) label = "FY " + fyM[1] + " revenue looks far too low";
+                    else if (/^No accounts/.test(i.title) && fyM) label = "FY " + fyM[1] + " accounts are not in this data";
+                    else if (/^Annual returns not in the data/.test(i.title)) label = "Annual returns for several years are not in this data";
+                    else if (/^Later filing/.test(i.title) && fyM) label = "FY " + fyM[1] + " accounts were filed " + (daysM ? daysM[1] + " days after year end" : "well after year end");
+                    else if (/^First year is a part year/.test(i.title)) label = "The first year is a part year";
+                    warnLines.push('<a href="#' + i.domId + '">' + label + "</a>");
+                }
+                if (warnLines.length) s.push("Verify before relying on the figures:<ul>" + warnLines.map(w => "<li>" + w + "</li>").join("") + "</ul>");
+                $("sum").innerHTML = (s.length ? s : [esc("No filings are available to summarise.")]).map(t => "<li>" + t + "</li>").join("");
+
+                const groups = [...new Set(events.map(e => e.fy).concat(gaps))].sort((a, b) => (a ?? 9999) - (b ?? 9999));
+                $("tl").innerHTML = groups.map(y => "<li><h3>" + (y === null ? "Undated" : "FY " + FY(y)) + "</h3><div>" + (gaps.includes(y) ? '<div class="ev f"><p><b>Accounts missing</b></p></div>' : "") + events.filter(e => e.fy === y).map(e => '<div class="ev' + (e.flag ? " f" : "") + '"><p><b>' + esc(e.title) + (e.flag ? " (flagged)" : "") + "</b></p><p>" + esc(e.body) + "</p><small>Filing " + esc(e.id) + ", dated " + show(e.d) + "</small></div>").join("") + "</div></li>").join("") || "<li>No events to show.</li>";
+
+                const happened = events.filter(e => /^(Share|Loan|Director)/.test(e.title));
+                let prev = null;
+                $("rows").innerHTML = years.map(y => {
+                    const a = use.get(y), n = [];
+                    if (!a) n.push("Accounts missing.");
+                    else {
+                        if (sus.has(y)) n.push("Doubtful figures, shown as filed.");
+                        else if (a.rev === null) n.push("Revenue not available.");
+                        else if (prev === null) n.push("First year in the data" + (partYear && y === first ? " (part year)." : "."));
+                        else if (partYear && prev === first) { n.push("Growth from " + FY(prev) + " is not shown because " + FY(prev) + " was a part year."); }
+                        else if (use.get(prev).rev > 0) { const c = (a.rev / use.get(prev).rev - 1) * 100; n.push("Revenue " + (c < 0 ? "down " : "up ") + Math.abs(c).toFixed(1) + "% from " + FY(prev) + (y - prev > 1 ? " (not a one-year change)" : "") + "."); }
+                        if (a.pro !== null && a.pro < 0) n.push("Loss year.");
+                        if (a.revised) n.push("Revised filing used.");
+                        if (a.r.unit !== "lakhs" && a.rev !== null) n.push("Filed in " + txt(a.r.unit, 10) + ".");
+                        if (!sus.has(y) && a.rev !== null) prev = y;
+                    }
+                    const loanConflict = happened.some(e => e.fy === y && e.title === "Loan repaid" && e.flag);
+                    if (loanConflict) n.push("Loan records conflict: the repayment filing is dated before the matching registration filing. See Data quality.");
+                    happened.filter(e => e.fy === y && !(loanConflict && /^Loan /.test(e.title))).forEach(e => n.push(e.body + (e.flag ? " (flagged)" : "")));
+                    return '<tr><th scope="row">FY ' + FY(y) + '</th><td data-l="Revenue">' + money(a ? a.rev : null) + '</td><td data-l="Profit or loss">' + money(a ? a.pro : null) + '</td><td data-l="What changed">' + esc(n.join(" ")) + "</td></tr>";
+                }).join("") || '<tr><td colspan="4">No financial data is available.</td></tr>';
+
+                $("issues").innerHTML = issues.map(i => '<article id="' + i.domId + '" class="card"><span class="tag ' + i.type + '">' + i.type + "</span><p><b>" + i.title + "</b></p><p>" + i.body + "</p></article>").join("") || "<p>" + (recs.length ? "No problems were detected by these checks." : "There is no data to check.") + "</p>";
+                $("raw").textContent = rawText;
+
+                const noteTxt = typeof data.note === "string" ? data.note.trim() : "";
+                const isFictional = /fictional|made up/i.test(noteTxt);
+                const lead = isFictional ? (data.company ? companyName : "This company") + " is fictional and every figure is made up. " : (data.company ? companyName + ". " : "");
+                if ($("foot")) $("foot").textContent = lead + "This page summarises supplied filing data and is not an audit, legal opinion or investment advice.";
+
+                drawCharts();
+            }
+
+            function chart(id, key, name) {
+                const el = $(id);
+                const { years, use, sus } = currentState;
+                if (!years.length) { el.textContent = "No data to chart."; return; }
+                const avail = el.clientWidth || 280;
+                const pad = 20;
+                const W = Math.max(avail, years.length * 48 + pad * 2), H = 240, step = (W - pad * 2) / years.length;
+                const vals = years.map(y => use.has(y) ? use.get(y)[key] : null), nums = vals.filter(v => v !== null);
+                const max = Math.max(0, ...nums), min = Math.min(0, ...nums), span = max - min || 1;
+                const Y = v => 26 + (max - v) / span * 156, z = Y(0);
+                const label = name + " in ₹ lakh. " + years.map((y, i) => FY(y) + ": " + (vals[i] === null ? "missing" : vals[i] + (sus.has(y) ? " doubtful" : ""))).join(", ");
+                let g = '<svg width="' + W + '" height="' + H + '" role="img" aria-label="' + esc(label) + '">';
+                years.forEach((y, i) => {
+                    const v = vals[i], x = pad + i * step + step / 2, w = Math.min(step * .58, 36);
+                    const t = (ty, s, c) => '<text x="' + x + '" y="' + ty + '" text-anchor="middle"' + (c ? ' style="fill:' + c + ';font-weight:700"' : "") + ">" + s + "</text>";
+                    if (v === null) g += t(z - 8, "none", "#9d2b2b");
+                    else {
+                        const top = Math.min(Y(v), z), h = Math.max(Math.abs(Y(v) - z), 2);
+                        g += '<rect x="' + (x - w / 2) + '" y="' + top + '" width="' + w + '" height="' + h + '" fill="' + (sus.has(y) ? "#d08a00" : v < 0 ? "#9d2b2b" : key === "rev" ? "#0f2440" : "#0b6e69") + '"/>';
+                        const shown = (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+                        g += t(v < 0 ? top + h + 13 : top - 5, shown + (sus.has(y) ? " !" : ""), sus.has(y) ? "#7d4e00" : "");
+                    }
+                    g += t(H - 6, FY(y).slice(2));
+                });
+                el.innerHTML = g + '<line x1="0" x2="' + W + '" y1="' + z + '" y2="' + z + '" stroke="#4d596b"/></svg>';
+                el.scrollLeft = el.scrollWidth;
+            }
+
+            function drawCharts() {
+                if (!currentState) return;
+                chart("c1", "rev", "Revenue");
+                chart("c2", "pro", "Profit or loss");
+            }
+
+            function loadRaw(rawText, statusEl, prefix, jumpTop) {
+                const res = parseInput(rawText);
+                if (!res.ok) {
+                    if (statusEl) { statusEl.textContent = res.error; statusEl.className = "msg err"; }
+                    return false;
+                }
+                const st = analyze(res.data, res.rawText, false);
+                render(st);
+                const recWord = st.readCount === 1 ? "record" : "records";
+                const dupMsg = st.dupCount ? "; " + st.dupCount + " " + (st.dupCount === 1 ? "duplicate" : "duplicates") + " counted once" : "";
+                const summary = "Loaded " + st.readCount + " " + recWord + dupMsg + ".";
+                const fullMsg = prefix ? prefix + " " + summary : summary;
+                if (statusEl) { statusEl.textContent = fullMsg; statusEl.className = "msg"; }
+                if (jumpTop && $("topBanner") && $("topMsg")) {
+                    $("topMsg").textContent = fullMsg;
+                    $("topBanner").hidden = false;
+                    if (typeof window.scrollTo === "function") window.scrollTo(0, 0);
+                }
+                return true;
+            }
+
+            // Boot with built-in sample data
+            const sampleText = $("data").textContent;
+            const boot = parseInput(sampleText);
+            if (boot.ok) render(analyze(boot.data, sampleText, false));
+            else render(analyze({}, sampleText, true));
+
+            if ($("file")) $("file").addEventListener("change", e => {
+                const f = e.target.files && e.target.files[0];
+                e.target.value = "";
+                if (!f) return;
+                if (f.size > 1024 * 1024) { $("msg").textContent = "File is over 1 MB (" + (f.size / 1048576).toFixed(2) + " MB). Choose a smaller file under 1 MB. Keeping the current page."; $("msg").className = "msg err"; return; }
+                const reader = new FileReader();
+                reader.onload = () => loadRaw(String(reader.result || ""), $("msg"), f.name + ":", true);
+                reader.readAsText(f);
+            });
+            if ($("loadBtn")) $("loadBtn").addEventListener("click", () => loadRaw($("paste").value, $("msg"), "", true));
+            if ($("resetBtn")) $("resetBtn").addEventListener("click", () => {
+                if ($("file")) $("file").value = "";
+                if ($("paste")) $("paste").value = "";
+                loadRaw(sampleText, $("msg"), "Reset to sample:", true);
+            });
+
+            let timer; addEventListener("resize", () => { clearTimeout(timer); timer = setTimeout(drawCharts, 150); });
+        })();
+    </script>
+</body>
+
+</html>

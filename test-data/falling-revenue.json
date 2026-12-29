@@ -1,0 +1,42 @@
+{
+  "company": "Declining Textiles Private Limited",
+  "filings": [
+    {
+      "id": "D101",
+      "form": "Incorporation",
+      "filed": "2020-04-01",
+      "financial_year": null,
+      "directors": [
+        "Rohan Mehta"
+      ],
+      "capital_inr": 1000000
+    },
+    {
+      "id": "D102",
+      "form": "Accounts",
+      "filed": "2021-10-20",
+      "financial_year": "2020-21",
+      "unit": "lakhs",
+      "revenue": 540,
+      "profit": 42
+    },
+    {
+      "id": "D103",
+      "form": "Accounts",
+      "filed": "2022-10-20",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 390.5,
+      "profit": 14
+    },
+    {
+      "id": "D104",
+      "form": "Accounts",
+      "filed": "2023-10-20",
+      "financial_year": "2022-23",
+      "unit": "lakhs",
+      "revenue": 210,
+      "profit": -18.5
+    }
+  ]
+}

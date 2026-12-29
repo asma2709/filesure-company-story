@@ -1,0 +1,23 @@
+{
+  "company": "Sri Venkateshwara Precision Engineering Aerospace Components & Industrial Packaging Solutions Private Limited",
+  "filings": [
+    {
+      "id": "N101",
+      "form": "Accounts",
+      "filed": "2023-10-25",
+      "financial_year": "2022-23",
+      "unit": "lakhs",
+      "revenue": 150,
+      "profit": 12.4
+    },
+    {
+      "id": "N102",
+      "form": "Accounts",
+      "filed": "2024-10-25",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 210,
+      "profit": 19.8
+    }
+  ]
+}
